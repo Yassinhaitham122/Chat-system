@@ -1,0 +1,144 @@
+.chat-app {
+  display: flex;
+  height: 80vh;
+  max-width: 900px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.conversation-list {
+  width: 220px;
+  border-right: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f0f0;
+  overflow-y: auto;
+}
+
+.conversation-item {
+  padding: 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.2s;
+}
+
+.conversation-item:hover {
+  background-color: #e0e0e0;
+}
+
+.conversation-item.active {
+  background-color: #d0d0d0;
+  font-weight: bold;
+}
+
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* الرسائل */
+.message-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-behavior: smooth;
+}
+
+/* الرسائل الفردية */
+.message-item {
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 70%;
+  word-wrap: break-word;
+  display: inline-block;
+}
+
+.message-item.user {
+  background-color: #dcf8c6;
+  align-self: flex-end;
+}
+
+.message-item.other {
+  background-color: #f1f0f0;
+  align-self: flex-start;
+}
+
+/* حاوية الـ input ثابتة */
+.message-input-container {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background-color: #fafafa;
+}
+
+.message-input-container input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.message-input-container button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.message-input-container button:hover {
+  background-color: #45a049;
+}
+
+
+.no-conversations {
+ padding: 20px;
+ text-align: center;
+ color: #777;
+ font-size: 15px;
+}
+
+.create-conv-btn {
+  display: block;
+  margin: 12px auto 0 auto;
+  padding: 8px 14px;
+  border: none;
+  background-color: #3b82f6; /* أزرق جميل */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.create-conv-btn:hover {
+  background-color: #2563eb; /* أغمق شويه */
+}
+
+.conversation-item {
+  padding: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.conversation-item:hover {
+  background-color: #f3f4f6;
+}
+
+.conversation-item.active {
+  background-color: #dbeafe; /* أزرق فاتح */
+  font-weight: bold;
+}
